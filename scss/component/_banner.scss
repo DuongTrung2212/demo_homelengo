@@ -1,18 +1,16 @@
 .flat-title-page {
-    position: relative;
-    margin: 0 auto;
     background-image: url("../../images/banner/blog-list-banner.png");
     background-position: center;
     background-size: cover;
-    margin: 50px 100px;
-    height: 350px;
-    border-radius: 30px;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+    border-radius: 15px;
+    padding-top: 123px;
+    padding-bottom: 123px;
     .container {
-        padding: 15px 0px;
-        margin: auto;
         .breadcrumb-content {
             color: var(--white);
-            padding: 123px 0px;
             .breadcrumb {
                 display: flex;
                 justify-content: center;

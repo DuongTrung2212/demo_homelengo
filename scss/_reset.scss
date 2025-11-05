@@ -241,7 +241,7 @@ input[type="search"],
 input[type="tel"],
 input[type="color"] {
     font-family: $font-main;
-    border: 1px solid var(--line);
+    border: 1px solid var(--outline);
     outline: 0;
     -webkit-box-shadow: none;
     -moz-box-shadow: none;
@@ -258,12 +258,12 @@ input[type="color"] {
     @include transition3;
     &:hover,
     &:focus {
-        border-color: var(--rgba-dark-2);
+        // border-color: var(--rgba-dark-2);
         outline: none;
         border: none;
     }
     &:active {
-        border-color: var(--rgba-dark-2);
+        // border-color: var(--rgba-dark-2);
         outline: none;
         border: none;
     }
@@ -354,21 +354,21 @@ h5,
 h6 {
     text-rendering: optimizeLegibility;
     color: var(--dark);
-    font-weight: 500;
+    font-weight: 600;
 }
 
 h1,
 .display-2xl {
-    font-size: 72px;
+    font-size: 54px;
     line-height: 90px;
 }
 .display-2xl-2 {
-    font-size: 69px;
+    font-size: 52px;
     line-height: 79px;
 }
 
 .display-xl-2 {
-    font-size: 64px;
+    font-size: 50px;
     line-height: 76.8px;
 }
 h2,
