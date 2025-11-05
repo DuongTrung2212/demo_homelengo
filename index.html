@@ -9,11 +9,22 @@
             name="viewport"
             content="width=device-width, initial-scale=1, maximum-scale=1"
         />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
         <!-- css -->
         <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="fonts/fonts.css" />
         <link
             href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
             rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://i.icomoon.io/public/temp/a97d0974c4/HomeLengo/style.css"
         />
     </head>
     <body>
@@ -30,13 +41,20 @@
                         </a>
                     </div>
                     <div class="menu-header">
-                        <div><p>Home</p></div>
+                        <div class="menu-item">
+                            <p>Home</p>
+                            <span class="icon-expand_more"></span>
+                            <div class="dropdown">
+                                <a href="">Homepage 1</a>
+                                <a href="">Homepage 2</a>
+                                <a href="">Homepage 3</a>
+                                <a href="">Homepage 4</a>
+                                <a href="">Homepage 5</a>
+                            </div>
+                        </div>
                         <div class="menu-item">
                             <p>Listing</p>
-                            <img
-                                src="images/actions/dropdown.png"
-                                alt="dropdown"
-                            />
+                            <span class="icon-expand_more"></span>
                             <div class="dropdown">
                                 <a href="">Homepage 1</a>
                                 <a href="">Homepage 2</a>
@@ -47,10 +65,7 @@
                         </div>
                         <div class="menu-item">
                             <p>Properties</p>
-                            <img
-                                src="images/actions/dropdown.png"
-                                alt="dropdown"
-                            />
+                            <span class="icon-expand_more"></span>
                             <div class="dropdown">
                                 <a href="">Homepage 1</a>
                                 <a href="">Homepage 2</a>
@@ -61,10 +76,7 @@
                         </div>
                         <div class="menu-item">
                             <p>Pages</p>
-                            <img
-                                src="images/actions/dropdown.png"
-                                alt="dropdown"
-                            />
+                            <span class="icon-expand_more"></span>
                             <div class="dropdown">
                                 <a href="">Homepage 1</a>
                                 <a href="">Homepage 2</a>
@@ -75,10 +87,7 @@
                         </div>
                         <div class="menu-item">
                             <p>Blog</p>
-                            <img
-                                src="images/actions/dropdown.png"
-                                alt="dropdown"
-                            />
+                            <span class="icon-expand_more"></span>
                             <div class="dropdown">
                                 <a href="">Homepage 1</a>
                                 <a href="">Homepage 2</a>
@@ -87,106 +96,379 @@
                                 <a href="">Homepage 5</a>
                             </div>
                         </div>
-                        <div>
+                        <div class="menu-item">
                             <p>Contacts</p>
-                            <img
-                                src="images/actions/dropdown.png"
-                                alt="dropdown"
-                                class="dropdown"
-                            />
+                            <span class="icon-expand_more"></span>
+                            <div class="dropdown">
+                                <a href="">Homepage 1</a>
+                                <a href="">Homepage 2</a>
+                                <a href="">Homepage 3</a>
+                                <a href="">Homepage 4</a>
+                                <a href="">Homepage 5</a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
                 <div class="login-submit">
                     <div class="login-header">
-                        <a href="index.html" class="logo-header">
-                            <img
-                                src="images/buttons/login.png"
-                                alt="login"
-                                class="submit-img"
-                            />
-                        </a>
+                        <button class="">
+                            <span class="icon-person_outline"></span>
+                            <p>Sign in</p>
+                        </button>
                     </div>
                     <div class="submit-header">
-                        <a href="index.html" class="logo-header">
-                            <img
-                                src="images/buttons/submit.png"
-                                alt="submit"
-                                class="submit-img"
-                            />
-                        </a>
+                        <button>
+                            <span class="icon-content_copy"></span>
+                            <p>Submit Property</p>
+                        </button>
                     </div>
                 </div>
             </header>
             <!-- /header -->
             <!-- content -->
-            <div class="content">
-                <div class="banner">
-                    <img src="../images/banner.jpg" />
-                    <div class="content-banner">
-                        <div class="description">
-                            <p>Find Your Dream Home</p>
-                            <p>
-                                We are a real estate agency that will help you
-                                find the best residence you dream of, let’s
-                                discuss for your dream house?
-                            </p>
-                        </div>
-                        <div class="search">
-                            <div class="search-for">
-                                <button>For rent</button>
-                                <button>For sale</button>
-                            </div>
-                            <div class="search-option">
-                                <div class="search-select">
-                                    <div>
-                                        <p>Type</p>
-                                        <span>All</span>
-                                        <ul>
-                                            <li>A</li>
-                                            <li>B</li>
-                                            <li>C</li>
-                                        </ul>
+            <section class="content flat-title-page">
+                <div class="container">
+                    <div class="breadcrumb-content">
+                        <ul class="breadcrumb">
+                            <li>Home</li>
+                            <li>/ Pages</li>
+                            <li>/ Latest News</li>
+                        </ul>
+                        <h1 class="text-center text-white title">
+                            Latest News
+                        </h1>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <div class="flat-blog-list">
+                                <div class="flat-blog-item">
+                                    <a>
                                         <img
-                                            src="images/actions/dropdown.png"
-                                            alt="dropdown"
+                                            src="images/blog/blog-lg-1.png"
+                                            alt="blog"
                                         />
-                                    </div>
-                                    <div>
-                                        <p>Location</p>
-                                        <div>
-                                            <input placeholder="" />
-                                            <img
-                                                src="images/actions/dropdown.png"
-                                                alt="dropdown"
-                                            />
+                                    </a>
+                                    <div class="content-box">
+                                        <div class="title-box">
+                                            <h5>
+                                                <a href="#"
+                                                    >Building gains into housing
+                                                    stocks and how to trade the
+                                                    sector</a
+                                                >
+                                            </h5>
+                                            <div
+                                                class="post-author d-flex fw-medium"
+                                            >
+                                                <div
+                                                    class="text-primary-new d-flex align-items-center gap-2 bold"
+                                                >
+                                                    <span
+                                                        class="icon-folder_open"
+                                                    ></span>
+                                                    <p>Furniture</p>
+                                                </div>
+                                                <p
+                                                    class="px-2 m-2 border-start text-on-surface-variant-1"
+                                                >
+                                                    January 30
+                                                </p>
+                                            </div>
                                         </div>
+                                        <p class="text-on-surface-variant-1">
+                                            Lorem ipsum dolor sit amet,
+                                            consectetur adipiscing elit. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc.
+                                        </p>
                                     </div>
-                                    <div>
-                                        <p>Keyword</p>
+                                </div>
+                                <div class="flat-blog-item">
+                                    <a>
+                                        <img
+                                            src="images/blog/blog-lg-2.png"
+                                            alt="blog"
+                                        />
+                                    </a>
+                                    <div class="content-box">
+                                        <div class="title-box">
+                                            <h5>
+                                                <a href="#"
+                                                    >92% of millennial
+                                                    homebuyers say inflation has
+                                                    impacted their plans</a
+                                                >
+                                            </h5>
+                                            <div
+                                                class="post-author d-flex fw-medium"
+                                            >
+                                                <div
+                                                    class="text-primary-new d-flex align-items-center gap-2 bold"
+                                                >
+                                                    <span
+                                                        class="icon-folder_open"
+                                                    ></span>
+                                                    <p>Furniture</p>
+                                                </div>
+                                                <p
+                                                    class="px-2 m-2 border-start text-on-surface-variant-1"
+                                                >
+                                                    January 30
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <p class="text-on-surface-variant-1">
+                                            Lorem ipsum dolor sit amet,
+                                            consectetur adipiscing elit. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flat-blog-item">
+                                    <a>
+                                        <img
+                                            src="images/blog/blog-lg-3.png"
+                                            alt="blog"
+                                        />
+                                    </a>
+                                    <div class="content-box">
+                                        <div class="title-box">
+                                            <h5>
+                                                <a href="#"
+                                                    >Building gains into housing
+                                                    stocks and how to trade the
+                                                    sector</a
+                                                >
+                                            </h5>
+                                            <div
+                                                class="post-author d-flex fw-medium"
+                                            >
+                                                <div
+                                                    class="text-primary-new d-flex align-items-center gap-2 bold"
+                                                >
+                                                    <span
+                                                        class="icon-folder_open"
+                                                    ></span>
+                                                    <p>Furniture</p>
+                                                </div>
+                                                <p
+                                                    class="px-2 m-2 border-start text-on-surface-variant-1"
+                                                >
+                                                    January 30
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <p class="text-on-surface-variant-1">
+                                            Lorem ipsum dolor sit amet,
+                                            consectetur adipiscing elit. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flat-blog-item">
+                                    <a>
+                                        <img
+                                            src="images/blog/blog-lg-4.png"
+                                            alt="blog"
+                                        />
+                                    </a>
+                                    <div class="content-box">
+                                        <div class="title-box">
+                                            <h5>
+                                                <a href="#"
+                                                    >The Art of Staging: How to
+                                                    Sell Your Home Quickly at a
+                                                    High Price.</a
+                                                >
+                                            </h5>
+                                            <div
+                                                class="post-author d-flex fw-medium"
+                                            >
+                                                <div
+                                                    class="text-primary-new d-flex align-items-center gap-2 bold"
+                                                >
+                                                    <span
+                                                        class="icon-folder_open"
+                                                    ></span>
+                                                    <p>Furniture</p>
+                                                </div>
+                                                <p
+                                                    class="px-2 m-2 border-start text-on-surface-variant-1"
+                                                >
+                                                    January 30
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <p class="text-on-surface-variant-1">
+                                            Lorem ipsum dolor sit amet,
+                                            consectetur adipiscing elit. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flat-blog-item">
+                                    <a>
+                                        <img
+                                            src="images/blog/blog-lg-5.png"
+                                            alt="blog"
+                                        />
+                                    </a>
+                                    <div class="content-box">
+                                        <div class="title-box">
+                                            <h5>
+                                                <a href="#"
+                                                    >Building gains into housing
+                                                    stocks and how to trade the
+                                                    sector</a
+                                                >
+                                            </h5>
+                                            <div
+                                                class="post-author d-flex fw-medium"
+                                            >
+                                                <div
+                                                    class="text-primary-new d-flex align-items-center gap-2 bold"
+                                                >
+                                                    <span
+                                                        class="icon-folder_open"
+                                                    ></span>
+                                                    <p>Furniture</p>
+                                                </div>
+                                                <p
+                                                    class="px-2 m-2 border-start text-on-surface-variant-1"
+                                                >
+                                                    January 30
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <p class="text-on-surface-variant-1">
+                                            Lorem ipsum dolor sit amet,
+                                            consectetur adipiscing elit. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc. Sed
+                                            euismod, nunc ut laoreet
+                                            consectetur, nisi nisl aliquam nunc,
+                                            eget aliquam nisl nisi eu nunc.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="widget-box search-blog">
+                                <h5>Search Blog</h5>
+                                <div>
+                                    <input placeholder="Search..." />
+                                    <span class="icon-search"></span>
+                                </div>
+                            </div>
+                            <div class="widget-box categories-blog">
+                                <h5>Categories</h5>
+                                <div class="">
+                                    <div class="categories-item">
+                                        <a href="">Market Updates</a>
+                                        <p>(50)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Buying Tips</a>
+                                        <p>(34)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Interior Inspiration</a>
+                                        <p>(69)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Investment Insights</a>
+                                        <p>(25)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Home Construction</a>
+                                        <p>(12)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Legal Guidance</a>
+                                        <p>(12)</p>
+                                    </div>
+                                    <div class="categories-item">
+                                        <a href="">Community Spotlight</a>
+                                        <p>(69)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="widget-box featured-listing-blog">
+                                <h5>Featured listings</h5>
+                                <div class="featured-list">
+                                    <div class="featured-item">
+                                        <img
+                                            src="images/featureds/featured-1.png"
+                                            alt="featured"
+                                        />
                                         <div>
-                                            <ul>
-                                                <li>A</li>
-                                                <li>B</li>
-                                                <li>C</li>
-                                            </ul>
-                                            <img
-                                                src="images/actions/dropdown.png"
-                                                alt="dropdown"
-                                            />
+                                            <a href="#">
+                                                Key Real Estate Trends to Watch
+                                                in 2024
+                                            </a>
+                                            <div
+                                                class="d-flex flex-row align-items-center gap-2"
+                                            >
+                                                <span
+                                                    class="icon-calendar_today"
+                                                ></span>
+                                                <p>February 16, 2024</p>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="search-action">
-                                    <button><p>Search advanced</p></button>
-                                    <button><p>Search</p></button>
+                            </div>
+                            <div class="widget-box join-our-newsletter-blog">
+                                <h5>Join our newsletter</h5>
+                                <p>
+                                    Signup to be the first to hear about
+                                    exclusive deals, special offers and upcoming
+                                    collections
+                                </p>
+                                <div>
+                                    <input placeholder="Enter your email" />
+                                    <span class="icon-send"></span>
+                                </div>
+                            </div>
+                            <div class="widget-box tag-blog">
+                                <h5>Popular tags</h5>
+
+                                <div>
+                                    <p>Property</p>
+                                    <p>Office</p>
+                                    <p>Finance</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
             <!-- /content -->
             <!-- footer -->
             <footer class="footer">
@@ -311,5 +593,10 @@
                 </div>
             </footer>
         </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
     </body>
 </html>

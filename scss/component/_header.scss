@@ -1,0 +1,100 @@
+#wrapper {
+    .header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 100px;
+        height: 78px;
+        font-weight: 600;
+        font-size: 16px;
+        .brand-menu {
+            display: flex;
+            align-items: center;
+            width: 977px;
+            height: 48px;
+            gap: 100px;
+            box-sizing: border-box;
+            .menu-header {
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                gap: 60px;
+                width: 600px;
+                height: 48px;
+                .menu-item {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 5px;
+                    position: relative;
+
+                    cursor: pointer;
+                    p {
+                        display: inline-block;
+                    }
+                    img {
+                        width: 12px;
+                        height: 12px;
+                    }
+                    &:hover {
+                        .dropdown {
+                            opacity: 1;
+                            pointer-events: auto;
+                            transform: translateY(0);
+                            visibility: visible;
+                        }
+                        img {
+                            transform: rotate(180deg);
+                        }
+                    }
+                    .dropdown {
+                        position: absolute;
+                        top: 100%;
+                        left: 0;
+                        display: flex;
+                        flex-direction: column;
+                        background: #ffffff;
+                        border-radius: 8px;
+                        min-width: 160px;
+                        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+                        padding: 8px 0;
+                        z-index: 100;
+                        opacity: 0;
+                        visibility: hidden;
+                        transform: translateY(10px);
+                        pointer-events: none;
+                        transition: all 0.3s ease-in-out;
+                        a {
+                            display: block;
+                            padding: 8px 16px;
+                            text-decoration: none;
+                            font-size: 14px;
+                            color: #000;
+                            &:hover {
+                                transition: background-color 0.2s ease;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .login-submit {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 16px;
+            .login-header {
+                button {
+                    color: var(--on-surface);
+                    background-color: white;
+                }
+            }
+            .submit-header {
+                button {
+                    color: var(--white);
+                }
+            }
+        }
+    }
+}

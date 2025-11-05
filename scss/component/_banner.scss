@@ -1,0 +1,24 @@
+.flat-title-page {
+    position: relative;
+    margin: 0 auto;
+    background-image: url("../../images/banner/blog-list-banner.png");
+    background-position: center;
+    background-size: cover;
+    margin: 50px 100px;
+    height: 350px;
+    border-radius: 30px;
+    .container {
+        padding: 15px 0px;
+        margin: auto;
+        .breadcrumb-content {
+            color: var(--white);
+            padding: 123px 0px;
+            .breadcrumb {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 4px;
+            }
+        }
+    }
+}
