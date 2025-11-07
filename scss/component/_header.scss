@@ -1,99 +1,118 @@
-#wrapper {
-    .header {
-        width: 100%;
+.header {
+    position: sticky;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    top: 0;
+    height: 78px;
+    font-weight: 600;
+    font-size: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    .brand-menu {
         display: flex;
-        justify-content: space-between;
         align-items: center;
-        padding: 15px 100px;
-        height: 78px;
-        font-weight: 600;
-        font-size: 16px;
-        .brand-menu {
+        width: 977px;
+        height: 48px;
+        gap: 100px;
+        box-sizing: border-box;
+        .menu-header {
             display: flex;
+            justify-content: space-around;
             align-items: center;
-            width: 977px;
+            width: 600px;
             height: 48px;
-            gap: 100px;
-            box-sizing: border-box;
-            .menu-header {
+            .menu-item {
                 display: flex;
-                justify-content: space-around;
+                justify-content: center;
                 align-items: center;
-                gap: 60px;
-                width: 600px;
-                height: 48px;
-                .menu-item {
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    gap: 5px;
-                    position: relative;
-
-                    cursor: pointer;
-                    p {
-                        display: inline-block;
+                padding-right: 65px;
+                position: relative;
+                cursor: pointer;
+                p {
+                    display: inline-block;
+                    padding: 27px 0;
+                }
+                span {
+                    font-size: var(--icon-font-size);
+                }
+                img {
+                    width: 12px;
+                    height: 12px;
+                }
+                &:hover {
+                    .dropdown {
+                        opacity: 1;
+                        pointer-events: auto;
+                        transform: translateY(0);
+                        visibility: visible;
                     }
                     img {
-                        width: 12px;
-                        height: 12px;
+                        transform: rotate(180deg);
                     }
-                    &:hover {
-                        .dropdown {
-                            opacity: 1;
-                            pointer-events: auto;
-                            transform: translateY(0);
-                            visibility: visible;
-                        }
-                        img {
-                            transform: rotate(180deg);
-                        }
-                    }
-                    .dropdown {
+                }
+                .dropdown {
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    display: flex;
+                    flex-direction: column;
+                    background: #ffffff;
+                    border-radius: 8px;
+                    min-width: 160px;
+                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+                    padding: 8px 0;
+                    z-index: 100;
+                    opacity: 0;
+                    visibility: hidden;
+                    transform: translateY(10px);
+                    pointer-events: none;
+                    transition: all 0.3s ease-in-out;
+                    ::after {
+                        content: "";
                         position: absolute;
-                        top: 100%;
-                        left: 0;
-                        display: flex;
-                        flex-direction: column;
-                        background: #ffffff;
-                        border-radius: 8px;
-                        min-width: 160px;
-                        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-                        padding: 8px 0;
-                        z-index: 100;
-                        opacity: 0;
-                        visibility: hidden;
-                        transform: translateY(10px);
-                        pointer-events: none;
-                        transition: all 0.3s ease-in-out;
-                        a {
-                            display: block;
-                            padding: 8px 16px;
-                            text-decoration: none;
-                            font-size: 14px;
-                            color: #000;
-                            &:hover {
-                                transition: background-color 0.2s ease;
-                            }
+                        width: 20px;
+                        height: 20px;
+                        top: -6px;
+                        left: 20px;
+                        background-color: rgb(255, 255, 255);
+                        transform: rotate(45deg);
+                        border-width: 6px;
+                        border-style: solid;
+                        border-color: transparent transparent #ffffff
+                            transparent;
+                    }
+                    a {
+                        display: block;
+                        padding: 8px 16px;
+                        text-decoration: none;
+                        font-size: 14px;
+                        color: #000;
+                        &:hover {
+                            transition: background-color 0.2s ease;
                         }
                     }
                 }
             }
         }
-        .login-submit {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            gap: 16px;
-            .login-header {
-                button {
-                    color: var(--on-surface);
-                    background-color: white;
-                }
+    }
+    .login-submit {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 16px;
+        .login-header {
+            button {
+                color: var(--on-surface);
+                background-color: white;
             }
-            .submit-header {
-                button {
-                    color: var(--white);
-                }
+        }
+        .submit-header {
+            button {
+                color: var(--white);
             }
         }
     }

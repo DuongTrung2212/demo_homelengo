@@ -1720,3 +1720,47 @@
 .flat-section {
     padding: 100px 0;
 }
+.blog-grid-list {
+    border-bottom: 1px solid var(--outline);
+    .blog-grid-item {
+        padding-bottom: 36px;
+        padding: 0 15px;
+        margin-bottom: 40px;
+        .img-blog-grid-item {
+            position: relative;
+            p {
+                position: absolute;
+                top: 12px;
+                left: 12px;
+                background-color: var(--primary-new);
+                color: var(--white);
+                padding: 6px 12px;
+                border-radius: 99px;
+                font-size: 12px;
+                font-weight: 600;
+            }
+        }
+        .content-blog-grid-item {
+            .categories {
+                display: flex;
+                gap: 12px;
+                color: var(--on-suface-variant-2);
+                font-size: 14px;
+                margin: 26px 0px 8px 0px;
+                p {
+                    &:nth-child(1) {
+                        padding-right: 10px;
+                        border-right: 1px solid var(--outline);
+                        color: var(--on-surface);
+                        font-weight: 600;
+                    }
+                }
+            }
+            .title {
+            }
+            .description {
+                color: var(--on-suface-variant-2);
+            }
+        }
+    }
+}

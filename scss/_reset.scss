@@ -157,7 +157,7 @@ li {
 }
 
 .container {
-    max-width: 1488px;
+    max-width: 1320px;
 }
 .container-2 {
     max-width: 1436px;
@@ -1342,6 +1342,10 @@ a {
     padding-top: 24px;
 }
 
+.pt-26 {
+    padding-top: 26px;
+}
+
 .box-center {
     position: absolute;
     top: 50% !important;
@@ -2121,4 +2125,8 @@ a {
 
 #sib-form {
     position: relative;
+}
+
+.icon {
+    font-size: 20px;
 }
